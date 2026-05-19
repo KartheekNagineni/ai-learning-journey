@@ -36,6 +36,7 @@ async def main():
     await start_agent(negotiator)
 
     print("\n[SYSTEM] All agents started. Scenarios will run automatically...")
+    # Wait enough time for both scenarios to complete
     await asyncio.sleep(15)
 
     print("\n===== FINAL SCHEDULE =====")
